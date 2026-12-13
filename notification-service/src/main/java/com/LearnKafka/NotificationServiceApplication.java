@@ -1,4 +1,4 @@
-package com.LearnKafka.notification_service;
+package com.LearnKafka;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

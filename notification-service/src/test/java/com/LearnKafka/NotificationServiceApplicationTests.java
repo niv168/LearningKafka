@@ -1,4 +1,4 @@
-package com.LearnKafka.notification_service;
+package com.LearnKafka;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
